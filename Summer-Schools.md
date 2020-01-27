@@ -8,6 +8,7 @@
 1. [CAJAL Computational Neuroscience](https://www.fens.org/Training/CAJAL-programme/) in Champalimaud, Portugal
 1. [IBRO-SIMONS Computational Neuroscience Imbizo](https://imbizo.africa/) in Cape Town, South Africa
 1. [Computational & Cognitive Neuroscience (CCN)](https://www.ccnss.org/) in Suzhou, China
+1. [OIST Computational Neuroscience Course (OCNC)] https://groups.oist.jp/ocnc in Okinawa, Japan
 
 ### Physics/Statistical Mechanics
 1. [Les Houches Summer School on Statistical Physics and Machine Learning](http://leshouches2020.krzakala.org/)
