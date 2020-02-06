@@ -2,10 +2,11 @@
 
 ## Machine learning, deep learning, RL
 * **Deep Learning** by Ian Goodfellow, Yoshua Bengio, Aaron Courville [(available online)](https://www.deeplearningbook.org/)
-* **Reinforcement Learning** by Andrew Barto and Richard Sutton
-* **Information Theory, Inference, and Learning Algorithms** by David MacKay
+* **Reinforcement Learning** by Andrew Barto and Richard Sutton [(available online)](http://incompleteideas.net/book/the-book.html)
+* **Information Theory, Inference, and Learning Algorithms** by David MacKay [(available online)](http://www.inference.org.uk/mackay/itila/p0.html)
 * **Machine Learning: A Probabilistic Perspective** by Kevin Murphy
-* **Pattern Recognition and Machine Learning** by Christopher Bishop
+* **Pattern Recognition and Machine Learning** by Christopher Bishop [(available online)](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/)
+* **Elements of Statistical Learning** by  Trevor Hastie, Robert Tibshirani, Jerome H. Friedman [(available online)](https://web.stanford.edu/~hastie/ElemStatLearn/)
 * **Statistical Mechanics of Learning** by A. Engel and C. Van den Broeck
 * **Introduction to the Theory of Neural Computation** by John Hertz, Anders Krogh, and Richard Palmer
 * **Mathematics for Machine Learning** by M. P. Deisenroth, A. A. Faisal, C. S. Ong [(available online)](https://mml-book.github.io/)
