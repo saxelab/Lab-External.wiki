@@ -21,3 +21,7 @@
 * **Biophysics of Computation** by Christof Koch
 * **An Introductory Course in Computational Neuroscience** by Paul Miller (more accessible than Dayan and Abbott)
 * **Fundamentals of Computational Neuroscience** by Thomas Trappenberg (more accessible than Dayan and Abbott)
+
+## Tools
+
+* [The Missing Semester](https://missing.csail.mit.edu) goes through using the shell, editors, and source control like git, etc. 
