@@ -14,6 +14,7 @@
 ### Physics/Statistical Mechanics
 1. [Les Houches Summer School on Statistical Physics and Machine Learning](http://leshouches2020.krzakala.org/)
 1. [Beg Rohu Statistical Physics Summer School](https://www.phys.ens.fr/spip.php?article2370&lang=en) in Brittany (with sailing!)
+1. [Lake Como School on Statistical Physics of Deep Learning](https://spdl.lakecomoschool.org/lectures/)
 
 ### Neurotechnology
 1. [NIN Summer School](https://summerschool.nin.nl/)
